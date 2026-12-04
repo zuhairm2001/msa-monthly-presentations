@@ -69,7 +69,7 @@ layout: cover
 
 <!--
 **Host**
-
+Jinghan:
 Hello everyone!
 
 Ask everyone to put in the chat who they are, what they're studying, what uni they're at and where they're based.
@@ -121,9 +121,8 @@ class: aoc
 
 <!--
 **Host**
-
+Zuhair: 
 Before we begin, I'd like to acknowledge the traditional custodians of the land and their continuing connection to our community.
-
 We pay respect to them, their culture, and to the elders, both past and present.
 -->
 
@@ -211,6 +210,10 @@ kicker: Accessibility
 }
 </style>
 
+<!--
+Jinghan
+-->
+
 ---
 layout: center
 kicker: Today's hosts
@@ -296,6 +299,10 @@ kicker: Agenda
 }
 </style>
 
+<!--
+Zuhair
+-->
+
 ---
 layout: split
 kicker: Get involved
@@ -320,6 +327,7 @@ A program for students who are passionate about technology and eager to share wh
 
 <!--
 **Host**
+Jinghan:
 
 A reminder about Microsoft Learn Student Ambassadors. If you want to become a student ambassador, there's a link on the screen to apply.
 
@@ -344,7 +352,7 @@ A tonne of free resources for learning software development and practising your 
 
 <!--
 **Host**
-
+JInghan: 
 I also want to highlight the Microsoft Student Hub, which contains a tonne of free resources, some of which are pictured. A key callout is the GitHub Student Developer Pack, which a lot of students enjoy.
 
 It's a fantastic resource if you're eager to learn about software development and practise your skills.
@@ -388,6 +396,7 @@ Catch up on Michelle Sandford's YouTube channel, including our technical worksho
 
 <!--
 **Host**
+Zuahir:
 
 All our sessions are recorded, and uploaded to Michelle Sandford's YouTube channel.
 
@@ -427,6 +436,7 @@ Sign up for the Microsoft.Source newsletter for:
 
 <!--
 **Host**
+Zuhair:
 
 There's also the Microsoft.Source newsletter, which is curated content for the developer community.
 
@@ -461,6 +471,8 @@ Watch your email, and the Facebook and LinkedIn groups.
 
 <!--
 **Host**
+Jinghan:
+
 
 Keep the cameras ready: we've got some more QR codes to keep up to date with what's coming. Watch your emails, and on the left there's the Facebook page for Microsoft Student Accelerator, and on the right the LinkedIn page.
 
@@ -504,6 +516,8 @@ Scan to follow MSA meetups near you.
 
 <!--
 **Host**
+Jinghan:
+
 
 Something really exciting: we also have in-person events. If you want to stay up to date with in-person events, scan the code on the screen.
 
@@ -647,8 +661,7 @@ We each used what was available to us, then turned it into evidence of growth an
 </style>
 
 <!--
-Sources: Jinghan, internal CV (Jinghan_Fu_M4_EAW4_QIBA_Template_CV_Revised.docx). Zuhair, public LinkedIn and resume.
-
+Sources: 
 **Jinghan, then Zuhair** · ~4 min (about 2 min each)
 
 **Jinghan:** We put our paths side by side because they look quite different, but the principle underneath is the same: we each used what was available to us, then turned it into evidence of growth and impact.
@@ -933,17 +946,19 @@ Three examples from our paths. Notice how each focuses on decisions, constraints
 </style>
 
 <!--
-Sources: Jinghan's examples, internal CV (Jinghan_Fu_M4_EAW4_QIBA_Template_CV_Revised.docx). Zuhair's example, public LinkedIn and resume.
+Sources: 
 
-**Jinghan (first two cards), then Zuhair (third card)** · ~4 min
+**Jinghan (first one card), then Zuhair (last two cards)** · ~4 min
 
 **Jinghan:** Here are three examples from our paths. As we go through them, notice that we're not just listing technologies. Each one focuses on decisions, constraints and outcomes.
 
 [click] First, the hackathon tool: an interactive unit-selection prototype. The challenge was prerequisite logic. Which units can you take, and in what order? We modelled it with graph-based logic, as a five-person team, and delivered it in 24 hours. The evidence is the Best Algorithm Prize, but just as importantly, it gave me a concrete story about making decisions under time pressure.
 
+
+**Zuhair:**
 [click] Second, an internship project: …
 
-[click] **Zuhair:** Sure. The third is an agentic AI product: …
+[click] Sure. The third is an agentic AI product: …
 
 What these three have in common is that you could explain each one in a minute: the problem, the hard part, and how we knew it worked. That's exactly what we want to help you do with your own experience next.
 -->
